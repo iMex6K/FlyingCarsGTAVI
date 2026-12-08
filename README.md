@@ -8,6 +8,8 @@ its momentum, slides through turns and loses lift when it gets too slow. A few s
 the radio goes quiet and your own flight song fades in. At top speed the screen picks up the game's
 nitro look.
 
+**[Watch the demo video](https://streamable.com/aare53)**
+
 > Single-player fun mod. Not affiliated with or endorsed by Rockstar Games or Take-Two.
 
 ## Features
