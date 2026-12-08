@@ -1,0 +1,11 @@
+# build output
+plugin/build/
+dist/
+
+# your own media: copyrighted material does not belong in this repository
+*.mp3
+*.wav
+*.ogg
+contact.png
+contact.jpg
+contact.jpeg

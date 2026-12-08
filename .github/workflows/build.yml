@@ -1,0 +1,32 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install MinGW-w64
+        run: sudo apt-get update && sudo apt-get install -y g++-mingw-w64-x86-64
+
+      - name: Build plugin
+        run: ./plugin/build.sh
+
+      - name: Assemble release folder
+        run: |
+          mkdir -p dist/bin/scripts dist/bin/plugins/HereWeGoAgain
+          cp scripts/HereWeGoAgain.luau dist/bin/scripts/
+          cp plugin/build/HereWeGoAgain.asi dist/bin/plugins/
+          cp config/HereWeGoAgain.ini dist/bin/plugins/HereWeGoAgain/
+          cp README.md LICENSE THIRD_PARTY_NOTICES.md dist/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HereWeGoAgain
+          path: dist/
