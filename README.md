@@ -10,6 +10,10 @@ nitro look.
 
 **[Watch the demo video](https://streamable.com/aare53)**
 
+> **No music, sounds or pictures included.** The song, the voice line and CJ's picture you see in the
+> video are copyrighted, so they are not in this repository. Add your own files, see
+> [Your own sounds and picture](#your-own-sounds-and-picture).
+
 > Single-player fun mod. Not affiliated with or endorsed by Rockstar Games or Take-Two.
 
 ## Features
