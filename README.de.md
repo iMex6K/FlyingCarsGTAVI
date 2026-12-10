@@ -19,11 +19,18 @@
 
 <p align="center"><b>Ruf CJ an und die Autos fliegen.</b> Der Flying-Cars-Cheat aus GTA San Andreas, jetzt in GTA VI.</p>
 
-Ruf im Handy "Carl Johnson" an (oder tippe `RIPAZHA`), hör *"Ah shit, here we go again"*, zieh bei Tempo
+Ruf im Handy "Carl Johnson" an (oder tippe `RIPAZHA`), spiel deinen eigenen Aktivierungssound ab, zieh bei Tempo
 die Nase hoch und dein Auto hebt ab. Es fliegt wie in San Andreas: Es fliegt dahin, wohin die Nase zeigt,
 behält seinen Schwung, rutscht durch Kurven und verliert Auftrieb, wenn es zu langsam wird. Ein paar
 Sekunden nach dem Abheben verstummt das Radio und dein eigenes Fluglied wird eingeblendet. Bei
 Höchstgeschwindigkeit bekommt das Bild den Nitro-Look des Spiels.
+
+> [!WARNING]
+> ## 🔇 Keine Sounds, keine Musik, keine Bilder enthalten
+> **Das Lied, der Sprachsatz "here we go again" und CJs Bild aus dem Video und den Screenshots sind NICHT im Mod enthalten.**
+> Sie sind urheberrechtlich geschützt, deshalb ist nichts davon im Download. Ohne eigene Dateien spielt der
+> Mod selbst keinen Sound ab und der Kontakt behält das Bild aus dem Spiel. Leg deine eigenen MP3s und dein Bild dazu, siehe
+> [Eigene Sounds und eigenes Bild](#eigene-sounds-und-eigenes-bild).
 
 <p align="center"><b><a href="https://streamable.com/aare53">▶ Demo-Video ansehen</a></b></p>
 
@@ -36,10 +43,6 @@ Höchstgeschwindigkeit bekommt das Bild den Nitro-Look des Spiels.
   <br>
   <sub>Ruf in den Kontakten "Carl Johnson" an, um den Cheat ein- oder auszuschalten.</sub>
 </p>
-
-> **Keine Musik, Sounds oder Bilder enthalten.** Das Lied, der Sprachsatz und CJs Bild aus dem Video und
-> den Screenshots sind urheberrechtlich geschützt und deshalb nicht in diesem Repository. Leg deine eigenen
-> Dateien dazu, siehe [Eigene Sounds und eigenes Bild](#eigene-sounds-und-eigenes-bild).
 
 > Spaß-Mod für den Einzelspieler. Nicht mit Rockstar Games oder Take-Two verbunden oder von ihnen unterstützt.
 

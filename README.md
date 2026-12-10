@@ -19,11 +19,18 @@
 
 <p align="center"><b>Call CJ to activate flying cars.</b> The flying cars cheat from GTA San Andreas, brought to GTA VI.</p>
 
-Call "Carl Johnson" on your phone (or type `RIPAZHA`), hear *"Ah shit, here we go again"*, pull the nose
+Call "Carl Johnson" on your phone (or type `RIPAZHA`), play your own activation sound, pull the nose
 up at speed and your car takes off. It flies the San Andreas way: it goes where the nose points, keeps
 its momentum, slides through turns and loses lift when it gets too slow. A few seconds after take-off
 the radio goes quiet and your own flight song fades in. At top speed the screen picks up the game's
 nitro look.
+
+> [!WARNING]
+> ## 🔇 No sounds, music or pictures included
+> **The song, the "here we go again" voice line and CJ's picture you see and hear in the video and screenshots are NOT part of this mod.**
+> They are copyrighted, so the download contains none of them. Out of the box the mod itself plays no sound and the
+> contact uses the game's own picture. Add your own MP3s and picture, see
+> [Your own sounds and picture](#your-own-sounds-and-picture).
 
 <p align="center"><b><a href="https://streamable.com/aare53">▶ Watch the demo video</a></b></p>
 
@@ -36,10 +43,6 @@ nitro look.
   <br>
   <sub>Call "Carl Johnson" in your contacts to switch the cheat on or off.</sub>
 </p>
-
-> **No music, sounds or pictures included.** The song, the voice line and CJ's picture you see in the
-> video and screenshots are copyrighted, so they are not in this repository. Add your own files, see
-> [Your own sounds and picture](#your-own-sounds-and-picture).
 
 > Single-player fun mod. Not affiliated with or endorsed by Rockstar Games or Take-Two.
 
