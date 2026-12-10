@@ -5,14 +5,14 @@
 <h1 align="center">Flying Cars for GTA VI</h1>
 
 <p align="center">
-  <a href="https://github.com/iMex6K/herewegoagain/releases/latest"><img src="https://img.shields.io/github/v/release/iMex6K/herewegoagain?style=for-the-badge&label=release&color=ff5c96" alt="Latest release"></a>
-  <a href="https://github.com/iMex6K/herewegoagain/releases"><img src="https://img.shields.io/github/downloads/iMex6K/herewegoagain/total?style=for-the-badge&label=downloads&color=ffb347" alt="Downloads"></a>
-  <a href="https://github.com/iMex6K/herewegoagain/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/iMex6K/herewegoagain/build.yml?branch=main&style=for-the-badge&label=build" alt="Build status"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/iMex6K/herewegoagain?style=for-the-badge&color=8a5cff" alt="License"></a>
+  <a href="https://github.com/iMex6K/FlyingCarsGTAVI/releases/latest"><img src="https://img.shields.io/github/v/release/iMex6K/FlyingCarsGTAVI?style=for-the-badge&label=release&color=ff5c96" alt="Latest release"></a>
+  <a href="https://github.com/iMex6K/FlyingCarsGTAVI/releases"><img src="https://img.shields.io/github/downloads/iMex6K/FlyingCarsGTAVI/total?style=for-the-badge&label=downloads&color=ffb347" alt="Downloads"></a>
+  <a href="https://github.com/iMex6K/FlyingCarsGTAVI/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/iMex6K/FlyingCarsGTAVI/build.yml?branch=main&style=for-the-badge&label=build" alt="Build status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/iMex6K/FlyingCarsGTAVI?style=for-the-badge&color=8a5cff" alt="License"></a>
   <br>
   <img src="https://img.shields.io/badge/GTA%20VI-1.0.2.1-1f1f2e?style=for-the-badge" alt="GTA VI 1.0.2.1">
   <a href="https://github.com/letilav0/VISE"><img src="https://img.shields.io/badge/VISE-0.3.1%2B-1f1f2e?style=for-the-badge" alt="VISE 0.3.1+"></a>
-  <a href="https://github.com/iMex6K/herewegoagain/stargazers"><img src="https://img.shields.io/github/stars/iMex6K/herewegoagain?style=for-the-badge&color=ffd678" alt="Stars"></a>
+  <a href="https://github.com/iMex6K/FlyingCarsGTAVI/stargazers"><img src="https://img.shields.io/github/stars/iMex6K/FlyingCarsGTAVI?style=for-the-badge&color=ffd678" alt="Stars"></a>
 </p>
 
 <p align="center"><b>English</b> | <a href="README.de.md">Deutsch</a></p>
