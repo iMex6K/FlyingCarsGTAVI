@@ -26,8 +26,8 @@ Sekunden nach dem Abheben verstummt das Radio und dein eigenes Fluglied wird ein
 Höchstgeschwindigkeit bekommt das Bild den Nitro-Look des Spiels.
 
 > [!WARNING]
-> ## 🔇 Keine Sounds, keine Musik, keine Bilder enthalten
-> **Das Lied, der Sprachsatz "here we go again" und CJs Bild aus dem Video und den Screenshots sind NICHT im Mod enthalten.**
+> ## 🔇 Keine Sounds, keine Musik, kein CJ-Bild enthalten
+> **Das Lied, der Sprachsatz "here we go again" und das CJ-Kontaktbild aus dem Video und den Screenshots sind NICHT im Mod enthalten.**
 > Sie sind urheberrechtlich geschützt, deshalb ist nichts davon im Download. Ohne eigene Dateien spielt der
 > Mod selbst keinen Sound ab und der Kontakt behält das Bild aus dem Spiel. Leg deine eigenen MP3s und dein Bild dazu, siehe
 > [Eigene Sounds und eigenes Bild](#eigene-sounds-und-eigenes-bild).

@@ -26,8 +26,8 @@ the radio goes quiet and your own flight song fades in. At top speed the screen 
 nitro look.
 
 > [!WARNING]
-> ## 🔇 No sounds, music or pictures included
-> **The song, the "here we go again" voice line and CJ's picture you see and hear in the video and screenshots are NOT part of this mod.**
+> ## 🔇 No sounds, no music, no CJ picture included
+> **The song, the "here we go again" voice line and the CJ contact picture you see and hear in the video and screenshots are NOT part of this mod.**
 > They are copyrighted, so the download contains none of them. Out of the box the mod itself plays no sound and the
 > contact uses the game's own picture. Add your own MP3s and picture, see
 > [Your own sounds and picture](#your-own-sounds-and-picture).
