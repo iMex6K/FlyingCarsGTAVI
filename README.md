@@ -1,6 +1,21 @@
-# Here We Go Again
+<p align="center">
+  <img src="docs/images/banner.jpg" alt="Flying Cars for GTA VI" width="100%">
+</p>
 
-**Call CJ to activate flying cars.** The flying cars cheat from GTA San Andreas, brought to GTA VI.
+<h1 align="center">Flying Cars for GTA VI</h1>
+
+<p align="center">
+  <a href="https://github.com/iMex6K/herewegoagain/releases/latest"><img src="https://img.shields.io/github/v/release/iMex6K/herewegoagain?style=for-the-badge&label=release&color=ff5c96" alt="Latest release"></a>
+  <a href="https://github.com/iMex6K/herewegoagain/releases"><img src="https://img.shields.io/github/downloads/iMex6K/herewegoagain/total?style=for-the-badge&label=downloads&color=ffb347" alt="Downloads"></a>
+  <a href="https://github.com/iMex6K/herewegoagain/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/iMex6K/herewegoagain/build.yml?branch=main&style=for-the-badge&label=build" alt="Build status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/iMex6K/herewegoagain?style=for-the-badge&color=8a5cff" alt="License"></a>
+  <br>
+  <img src="https://img.shields.io/badge/GTA%20VI-1.0.2.1-1f1f2e?style=for-the-badge" alt="GTA VI 1.0.2.1">
+  <a href="https://github.com/letilav0/VISE"><img src="https://img.shields.io/badge/VISE-0.3.1%2B-1f1f2e?style=for-the-badge" alt="VISE 0.3.1+"></a>
+  <a href="https://github.com/iMex6K/herewegoagain/stargazers"><img src="https://img.shields.io/github/stars/iMex6K/herewegoagain?style=for-the-badge&color=ffd678" alt="Stars"></a>
+</p>
+
+<p align="center"><b>Call CJ to activate flying cars.</b> The flying cars cheat from GTA San Andreas, brought to GTA VI.</p>
 
 Call "Carl Johnson" on your phone (or type `RIPAZHA`), hear *"Ah shit, here we go again"*, pull the nose
 up at speed and your car takes off. It flies the San Andreas way: it goes where the nose points, keeps
@@ -8,10 +23,20 @@ its momentum, slides through turns and loses lift when it gets too slow. A few s
 the radio goes quiet and your own flight song fades in. At top speed the screen picks up the game's
 nitro look.
 
-**[Watch the demo video](https://streamable.com/aare53)**
+<p align="center"><b><a href="https://streamable.com/aare53">▶ Watch the demo video</a></b></p>
+
+<p align="center">
+  <img src="docs/images/flying-city.jpg" alt="Flying between the skyscrapers downtown" width="49%">
+  <img src="docs/images/flying-airport.jpg" alt="Flying over the airport at sunset" width="49%">
+</p>
+<p align="center">
+  <img src="docs/images/phone-contact.jpg" alt="The Carl Johnson contact in the phone" width="40%">
+  <br>
+  <sub>Call "Carl Johnson" in your contacts to switch the cheat on or off.</sub>
+</p>
 
 > **No music, sounds or pictures included.** The song, the voice line and CJ's picture you see in the
-> video are copyrighted, so they are not in this repository. Add your own files, see
+> video and screenshots are copyrighted, so they are not in this repository. Add your own files, see
 > [Your own sounds and picture](#your-own-sounds-and-picture).
 
 > Single-player fun mod. Not affiliated with or endorsed by Rockstar Games or Take-Two.
@@ -44,13 +69,17 @@ build 1.0.2.1 the plugin's game features switch themselves off and only sound an
 2. Copy the contents of the `bin` folder into your emulator's `bin` folder (the folder with `vise.ini`):
 
    ```
-   bin\scripts\HereWeGoAgain.luau
-   bin\plugins\HereWeGoAgain.asi
-   bin\plugins\HereWeGoAgain\HereWeGoAgain.ini
+   bin\scripts\FlyingCars.luau
+   bin\plugins\FlyingCars.asi
+   bin\plugins\FlyingCars\FlyingCars.ini
    ```
 
-3. Add your own media to `bin\plugins\HereWeGoAgain\` (see next section). All of it is optional.
-4. Start the game. `bin\vise.log` should contain `HereWeGoAgain: loaded, cheat is OFF`.
+3. Add your own media to `bin\plugins\FlyingCars\` (see next section). All of it is optional.
+4. Start the game. `bin\vise.log` should contain `FlyingCars: loaded, cheat is OFF`.
+
+**Upgrading from 1.0 ("Here We Go Again")?** The mod was renamed. Delete the old
+`bin\scripts\HereWeGoAgain.luau`, `bin\plugins\HereWeGoAgain.asi` and move your media and ini from
+`bin\plugins\HereWeGoAgain\` to `bin\plugins\FlyingCars\` (rename the ini to `FlyingCars.ini`).
 
 The script reloads by itself when you save it, the plugin only loads at game start.
 
@@ -83,18 +112,18 @@ Land on all four wheels and the game takes over the car again.
 ## Settings
 
 - **Flight model, combos, music timing, nitro effect:** the `CFG` table at the top of
-  `HereWeGoAgain.luau`. Every value has a comment. Save the file and VISE reloads it.
+  `FlyingCars.luau`. Every value has a comment. Save the file and VISE reloads it.
 - **Volumes, fades, message duration, engine sound fix, contact picture:**
-  `bin\plugins\HereWeGoAgain\HereWeGoAgain.ini`.
+  `bin\plugins\FlyingCars\FlyingCars.ini`.
 
 ## How it works
 
 ```
-HereWeGoAgain.luau  --vise.storage-->  bin\scripts\.data\HereWeGoAgain.json  --polled by-->  HereWeGoAgain.asi
+FlyingCars.luau  --vise.storage-->  bin\scripts\.data\FlyingCars.json  --polled by-->  FlyingCars.asi
 (cheat, flight, phone)                 (flying, music_on, sfx_seq, toast...)                 (audio, message, engine, picture)
 ```
 
-**The script** ([`scripts/HereWeGoAgain.luau`](scripts/HereWeGoAgain.luau)) runs every frame on the game's
+**The script** ([`scripts/FlyingCars.luau`](scripts/FlyingCars.luau)) runs every frame on the game's
 script thread through VISE. While the car is airborne it reads the stick and pedals, computes pitch, yaw
 and roll itself and writes rotation and velocity back with `SET_ENTITY_ROTATION` and
 `SET_ENTITY_VELOCITY`. Gravity still comes from the game. Lift grows with speed squared, air drag is set
@@ -143,19 +172,22 @@ The plugin is built with MinGW-w64 (Linux, WSL or MSYS2):
 
 ```bash
 sudo apt install g++-mingw-w64-x86-64
-./plugin/build.sh          # -> plugin/build/HereWeGoAgain.asi
+./plugin/build.sh          # -> plugin/build/FlyingCars.asi
 ```
 
 GitHub Actions builds every push and pull request and uploads a ready-to-copy `bin` folder as an
 artifact. To check the script, the VISE repository ships a validator:
-`python3 scripts/validate-luau-scripts.py HereWeGoAgain.luau --strict`.
+`python3 scripts/validate-luau-scripts.py FlyingCars.luau --strict`.
 
 ## Kurzanleitung (Deutsch)
 
 1. Inhalt des `bin`-Ordners aus dem Release in den `bin`-Ordner des Emulators kopieren (dort, wo `vise.ini` liegt).
-2. Eigene Dateien nach `bin\plugins\HereWeGoAgain\` legen: `music.mp3` (Lied beim Fliegen),
+2. Eigene Dateien nach `bin\plugins\FlyingCars\` legen: `music.mp3` (Lied beim Fliegen),
    `activate.mp3` (Sound beim Aktivieren), `contact.png` (Bild für den Kontakt). Alles optional.
 3. Spiel starten, im Handy "Carl Johnson" anrufen oder `RIPAZHA` tippen. Mit etwa 60 km/h die Nase hochziehen.
+
+Wer Version 1.0 ("Here We Go Again") installiert hat: die alten `HereWeGoAgain`-Dateien löschen und eigene
+Dateien nach `bin\plugins\FlyingCars\` verschieben.
 
 Die Meldung "Cheat aktiviert" erscheint auf Deutsch, wenn Windows auf Deutsch eingestellt ist.
 

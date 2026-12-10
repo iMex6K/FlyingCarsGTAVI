@@ -103,7 +103,7 @@ DWORD WINAPI ui_thread(void*) {
     WNDCLASSW wc{};
     wc.lpfnWndProc = window_proc;
     wc.hInstance = instance;
-    wc.lpszClassName = L"HereWeGoAgainMessage";
+    wc.lpszClassName = L"FlyingCarsMessage";
     RegisterClassW(&wc);
     g_window = CreateWindowExW(WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_TOPMOST | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE,
                                wc.lpszClassName, L"", WS_POPUP, 0, 0, 10, 10, nullptr, nullptr, instance, nullptr);

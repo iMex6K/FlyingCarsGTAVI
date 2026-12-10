@@ -1,11 +1,11 @@
-// main.cpp - HereWeGoAgain.asi, the native half of the "flying cars" mod (VISE plugin)
+// main.cpp - FlyingCars.asi, the native half of the "flying cars" mod (VISE plugin)
 //
 //   * plays the flight song and the activation sound           (audio.cpp)
 //   * shows the small "cheat activated" message                (message.cpp)
 //   * keeps the engine sounding normal while the car flies     (engine_sound.cpp)
 //   * shows your picture for the "Carl Johnson" phone contact  (contact_picture.cpp)
 //
-// It follows the Luau script HereWeGoAgain.luau through the vise.storage file (storage_link.cpp).
+// It follows the Luau script FlyingCars.luau through the vise.storage file (storage_link.cpp).
 #include "common.h"
 
 #include "audio.h"
@@ -22,8 +22,8 @@ namespace hwga {
 
 namespace {
 
-constexpr char kName[] = "HereWeGoAgain";
-constexpr char kVersion[] = "1.0.0";
+constexpr char kName[] = "FlyingCars";
+constexpr char kVersion[] = "1.1.0";
 constexpr char kAuthor[] = "iMex6K";
 constexpr DWORD kPollMs = 15;
 
@@ -125,15 +125,15 @@ VISE_PLUGIN_ENTRY(const vise_host_api_v1* host, vise_plugin_info_v1* info) {
         info->author = {kAuthor, sizeof(kAuthor) - 1};
     }
 
-    // bin\plugins\HereWeGoAgain.asi -> bin\plugins\HereWeGoAgain\ and bin\scripts\.data\HereWeGoAgain.json
+    // bin\plugins\FlyingCars.asi -> bin\plugins\FlyingCars\ and bin\scripts\.data\FlyingCars.json
     const std::wstring plugins = module_dir();
     const std::wstring bin = plugins.substr(0, plugins.find_last_of(L"\\/", plugins.size() - 2) + 1);
-    g_paths.data_dir = plugins + L"HereWeGoAgain\\";
-    g_paths.ini = g_paths.data_dir + L"HereWeGoAgain.ini";
-    g_paths.log = g_paths.data_dir + L"HereWeGoAgain.log";
-    g_paths.storage = bin + L"scripts\\.data\\HereWeGoAgain.json";
+    g_paths.data_dir = plugins + L"FlyingCars\\";
+    g_paths.ini = g_paths.data_dir + L"FlyingCars.ini";
+    g_paths.log = g_paths.data_dir + L"FlyingCars.log";
+    g_paths.storage = bin + L"scripts\\.data\\FlyingCars.json";
     CreateDirectoryW(g_paths.data_dir.c_str(), nullptr);
-    log("HereWeGoAgain %s loaded", kVersion);
+    log("FlyingCars %s loaded", kVersion);
 
     if (game::init(host)) {
         engine_sound::set_enabled(ini_int(L"engine_sound_fix", 1) != 0);
