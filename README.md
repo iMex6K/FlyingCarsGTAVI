@@ -1,6 +1,21 @@
-# Here We Go Again
+<p align="center">
+  <img src="docs/images/banner.jpg" alt="Here We Go Again: flying cars for GTA VI" width="100%">
+</p>
 
-**Call CJ to activate flying cars.** The flying cars cheat from GTA San Andreas, brought to GTA VI.
+<h1 align="center">Here We Go Again</h1>
+
+<p align="center">
+  <a href="https://github.com/iMex6K/herewegoagain/releases/latest"><img src="https://img.shields.io/github/v/release/iMex6K/herewegoagain?style=for-the-badge&label=release&color=ff5c96" alt="Latest release"></a>
+  <a href="https://github.com/iMex6K/herewegoagain/releases"><img src="https://img.shields.io/github/downloads/iMex6K/herewegoagain/total?style=for-the-badge&label=downloads&color=ffb347" alt="Downloads"></a>
+  <a href="https://github.com/iMex6K/herewegoagain/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/iMex6K/herewegoagain/build.yml?branch=main&style=for-the-badge&label=build" alt="Build status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/iMex6K/herewegoagain?style=for-the-badge&color=8a5cff" alt="License"></a>
+  <br>
+  <img src="https://img.shields.io/badge/GTA%20VI-1.0.2.1-1f1f2e?style=for-the-badge" alt="GTA VI 1.0.2.1">
+  <a href="https://github.com/letilav0/VISE"><img src="https://img.shields.io/badge/VISE-0.3.1%2B-1f1f2e?style=for-the-badge" alt="VISE 0.3.1+"></a>
+  <a href="https://github.com/iMex6K/herewegoagain/stargazers"><img src="https://img.shields.io/github/stars/iMex6K/herewegoagain?style=for-the-badge&color=ffd678" alt="Stars"></a>
+</p>
+
+<p align="center"><b>Call CJ to activate flying cars.</b> The flying cars cheat from GTA San Andreas, brought to GTA VI.</p>
 
 Call "Carl Johnson" on your phone (or type `RIPAZHA`), hear *"Ah shit, here we go again"*, pull the nose
 up at speed and your car takes off. It flies the San Andreas way: it goes where the nose points, keeps
@@ -8,10 +23,20 @@ its momentum, slides through turns and loses lift when it gets too slow. A few s
 the radio goes quiet and your own flight song fades in. At top speed the screen picks up the game's
 nitro look.
 
-**[Watch the demo video](https://streamable.com/aare53)**
+<p align="center"><b><a href="https://streamable.com/aare53">▶ Watch the demo video</a></b></p>
+
+<p align="center">
+  <img src="docs/images/flying-city.jpg" alt="Flying between the skyscrapers downtown" width="49%">
+  <img src="docs/images/flying-airport.jpg" alt="Flying over the airport at sunset" width="49%">
+</p>
+<p align="center">
+  <img src="docs/images/phone-contact.jpg" alt="The Carl Johnson contact in the phone" width="40%">
+  <br>
+  <sub>Call "Carl Johnson" in your contacts to switch the cheat on or off.</sub>
+</p>
 
 > **No music, sounds or pictures included.** The song, the voice line and CJ's picture you see in the
-> video are copyrighted, so they are not in this repository. Add your own files, see
+> video and screenshots are copyrighted, so they are not in this repository. Add your own files, see
 > [Your own sounds and picture](#your-own-sounds-and-picture).
 
 > Single-player fun mod. Not affiliated with or endorsed by Rockstar Games or Take-Two.
