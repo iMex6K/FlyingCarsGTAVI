@@ -24,7 +24,7 @@ jobs:
           cp scripts/FlyingCars.luau dist/bin/scripts/
           cp plugin/build/FlyingCars.asi dist/bin/plugins/
           cp config/FlyingCars.ini dist/bin/plugins/FlyingCars/
-          cp README.md LICENSE THIRD_PARTY_NOTICES.md dist/
+          cp README.md README.de.md LICENSE THIRD_PARTY_NOTICES.md dist/
 
       - uses: actions/upload-artifact@v4
         with:

@@ -15,6 +15,8 @@
   <a href="https://github.com/iMex6K/herewegoagain/stargazers"><img src="https://img.shields.io/github/stars/iMex6K/herewegoagain?style=for-the-badge&color=ffd678" alt="Stars"></a>
 </p>
 
+<p align="center"><b>English</b> | <a href="README.de.md">Deutsch</a></p>
+
 <p align="center"><b>Call CJ to activate flying cars.</b> The flying cars cheat from GTA San Andreas, brought to GTA VI.</p>
 
 Call "Carl Johnson" on your phone (or type `RIPAZHA`), hear *"Ah shit, here we go again"*, pull the nose
@@ -109,6 +111,8 @@ Missing files are simply skipped.
 
 Land on all four wheels and the game takes over the car again.
 
+The on-screen message is shown in German when Windows is set to German.
+
 ## Settings
 
 - **Flight model, combos, music timing, nitro effect:** the `CFG` table at the top of
@@ -178,18 +182,6 @@ sudo apt install g++-mingw-w64-x86-64
 GitHub Actions builds every push and pull request and uploads a ready-to-copy `bin` folder as an
 artifact. To check the script, the VISE repository ships a validator:
 `python3 scripts/validate-luau-scripts.py FlyingCars.luau --strict`.
-
-## Kurzanleitung (Deutsch)
-
-1. Inhalt des `bin`-Ordners aus dem Release in den `bin`-Ordner des Emulators kopieren (dort, wo `vise.ini` liegt).
-2. Eigene Dateien nach `bin\plugins\FlyingCars\` legen: `music.mp3` (Lied beim Fliegen),
-   `activate.mp3` (Sound beim Aktivieren), `contact.png` (Bild für den Kontakt). Alles optional.
-3. Spiel starten, im Handy "Carl Johnson" anrufen oder `RIPAZHA` tippen. Mit etwa 60 km/h die Nase hochziehen.
-
-Wer Version 1.0 ("Here We Go Again") installiert hat: die alten `HereWeGoAgain`-Dateien löschen und eigene
-Dateien nach `bin\plugins\FlyingCars\` verschieben.
-
-Die Meldung "Cheat aktiviert" erscheint auf Deutsch, wenn Windows auf Deutsch eingestellt ist.
 
 ## Credits
 
