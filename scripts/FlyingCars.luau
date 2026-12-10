@@ -1,9 +1,9 @@
 --[[
-    HereWeGoAgain.luau - the "flying cars" cheat from GTA San Andreas, for GTA VI.
+    FlyingCars.luau - Flying Cars for GTA VI: the flying cars cheat from GTA San Andreas in GTA VI.
 
     Runtime : VISE 0.3.x Luau (vise-luau.asi), GTA VI Xbox build 1.0.2.1 on a LarpCity-based emulator.
-    Install : bin\scripts\HereWeGoAgain.luau  (VISE hot-reloads the file when it is saved)
-    Partner : bin\plugins\HereWeGoAgain.asi    (music, sounds, on-screen message, engine sound fix,
+    Install : bin\scripts\FlyingCars.luau  (VISE hot-reloads the file when it is saved)
+    Partner : bin\plugins\FlyingCars.asi    (music, sounds, on-screen message, engine sound fix,
                                                 contact picture). The script works without it, you just
                                                 lose those extras.
 
@@ -22,7 +22,7 @@
 
     How the parts talk to each other
         The script writes a few values with vise.storage. VISE saves them immediately to
-        bin\scripts\.data\HereWeGoAgain.json, and the plugin polls that file:
+        bin\scripts\.data\FlyingCars.json, and the plugin polls that file:
             enabled  (bool)    cheat state, informational
             flying   (bool)    car is airborne under script control -> plugin keeps the wheels spinning
             music_on (bool)    fade the flight song in or out
@@ -85,7 +85,7 @@ local CFG = {
 ---------------------------------------------------------------------------
 -- Constants
 ---------------------------------------------------------------------------
-local LOG_PREFIX = "HereWeGoAgain: "
+local LOG_PREFIX = "FlyingCars: "
 local PLAYER_CONTROL = 0 -- control index of the local player for PAD:: natives
 local ROT_ORDER = 2 -- rotation order used with GET/SET_ENTITY_ROTATION (values are radians in GTA VI)
 local GRAVITY = 9.81

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Builds HereWeGoAgain.asi with MinGW-w64 (Linux, WSL or MSYS2).
+# Builds FlyingCars.asi with MinGW-w64 (Linux, WSL or MSYS2).
 #   Debian/Ubuntu: sudo apt install g++-mingw-w64-x86-64
-# Output: plugin/build/HereWeGoAgain.asi
+# Output: plugin/build/FlyingCars.asi
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -14,7 +14,7 @@ mkdir -p build
     -Isrc -Ithird_party/vise -Ithird_party/minimp3 -Ithird_party/stb \
     -shared -static -static-libgcc -static-libstdc++ \
     src/*.cpp \
-    -o build/HereWeGoAgain.asi \
+    -o build/FlyingCars.asi \
     -lwinmm -lgdi32 -luser32 -Wl,--kill-at
-"$STRIP" build/HereWeGoAgain.asi
-echo "built plugin/build/HereWeGoAgain.asi"
+"$STRIP" build/FlyingCars.asi
+echo "built plugin/build/FlyingCars.asi"
